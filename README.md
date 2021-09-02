@@ -11,9 +11,9 @@ Please work through the notebooks in this particular order:
 1. [Gradient_Descent](1_Gradient_Descent.ipynb)
 2. [Gradient_Descent_Visuallization](2_Gradient_Descent_Visualization.ipynb)
 3. [Gradient_Descent_Codealong](3_Gradient_Descent_Codealong.ipynb)
+4. [Bonus_Classification](4_Bonus_Classification.ipynb)
 
-In the first notebook, you will see code, that conduct every step of the Gradient Descent. Try to understand what is happenening in each line and document every step. The second notebook will show you how Gradient Descent really looks like and in the third notebook it's your task to build Gradient Descent from scratch.
-
+In the first notebook, you will see code, that conduct every step of the Gradient Descent. Try to understand what is happenening in each line and document every step. The second notebook will show you how Gradient Descent really looks like and in the third notebook it's your task to build Gradient Descent from scratch. In the last notebook, you will see a simple classification example, it is a little look ahead for the next days.
 
 ## Environment
 
