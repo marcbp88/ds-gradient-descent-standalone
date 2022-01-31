@@ -13,7 +13,8 @@ Please work through the notebooks in this particular order:
 3. [Gradient_Descent_Codealong](3_Gradient_Descent_Codealong.ipynb)
 4. [Bonus_Classification](4_Bonus_Classification.ipynb)
 
-In the first notebook, you will see code, that conduct every step of the Gradient Descent. Try to understand what is happenening in each line and document every step. The second notebook will show you how Gradient Descent really looks like and in the third notebook it's your task to build Gradient Descent from scratch. In the last notebook, you will see a simple classification example, it is a little look ahead for the next days.
+In the first notebook, you will see the code that performs each step of the gradient descent. Try to understand what happens in each line and document each step. The second notebook shows you what gradient descent really looks like (visually), and in the third notebook it's your job to write the code for gradient descent from scratch. In the last notebook, you will see a simple classification example that will give you a little preview of what to expect in the next few days.
+
 
 ## Environment
 
@@ -28,3 +29,5 @@ source .venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
+
+*Note: If there are errors during environment setup, try removing the versions from the failing packages in the requirements file.*
