@@ -23,7 +23,7 @@ The same procedure as last time... the same procedure as every time!
 Create a new environment using the requirements file in this repo.
 
 ```Bash
-pyenv local 3.9.8
+pyenv local 3.11.3
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
