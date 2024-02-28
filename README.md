@@ -1,3 +1,6 @@
+[![Shipping files](https://github.com/neuefische/ds-gradient-descent/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-gradient-descent/actions/workflows/workflow-02.yml)
+
+
 # Gradient Descent
 
 The objective of ANY Machine Learning Model is to find parameters, weights or a structure that minimizes the Cost function.
